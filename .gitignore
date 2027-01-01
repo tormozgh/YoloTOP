@@ -1,0 +1,14 @@
+/build/
+/Release/
+/Marketing/
+/scratch/
+/_backup_original/
+/3rdParty/onnxruntime/
+/3rdParty/onnxruntime_dml/
+/TD_SDK/*.h
+*.obj
+*.pt
+*.zip
+*.rar
+*.tmp
+/3rdParty/directml/DirectML.dll

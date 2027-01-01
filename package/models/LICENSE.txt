@@ -1,0 +1,4 @@
+yolo11n.onnx and yolo26n-seg.onnx are (c) Ultralytics, licensed under AGPL-3.0
+(full text: LICENSE.txt in the parent folder, https://www.ultralytics.com/license).
+They are ONNX exports of the official yolo11n.pt and yolo26n-seg.pt weights.
+Source: https://github.com/ultralytics/ultralytics
